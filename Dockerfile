@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 ENV GLIBC_VERSION 2.33-r0
 
